@@ -1,0 +1,18 @@
+bambo@MrBello:~/proof_program$ anchor deploy
+Warning: 'anchor deploy' is deprecated. Use 'anchor program deploy' instead.
+Deploying cluster: https://api.devnet.solana.com
+Upgrade authority: /home/bambo/.config/solana/id.json
+Deploying program "proof_program"...
+Program path: /home/bambo/proof_program/target/deploy/proof_program.so...
+Program ID: CEfAWP2kJ3TNBbJpY6FRQGKWhqAFWVGd7V19hc8jK9Do
+
+Writing metadata account...
+ ├─ metadata: Hnj84JS37xsjLNxBr9f6JfGhqSBeBC5imDerdC8GAya6
+ ├─ program: CEfAWP2kJ3TNBbJpY6FRQGKWhqAFWVGd7V19hc8jK9Do
+ └─ seed: idl
+
+[Success] Operation executed successfully
+IDL initialized.
+✓ Idl metadata created/updated
+Deploy success
+bambo@MrBello:~/proof_program$ 
